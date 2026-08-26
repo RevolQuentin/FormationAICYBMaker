@@ -18,7 +18,7 @@ Utilisez les **flèches du clavier** ou les touches **Z Q S D** pour déplacer l
 
 ## Lancer le jeu
 
-Le projet ne nécessite aucune installation ni dépendance. Ouvrez simplement [https://revolquentin.github.io/FormationAICYBMaker/https://revolquentin.github.io/FormationAICYBMaker/](https://revolquentin.github.io/FormationAICYBMaker/) dans un navigateur web moderne.
+Le projet ne nécessite aucune installation ni dépendance. Ouvrez simplement dans un navigateur web moderne :[https://revolquentin.github.io/FormationAICYBMaker/https://revolquentin.github.io/FormationAICYBMaker/](https://revolquentin.github.io/FormationAICYBMaker/) 
 
 ## Contenu de l’évaluation
 
