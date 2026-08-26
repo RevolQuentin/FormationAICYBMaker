@@ -18,15 +18,7 @@ Utilisez les **flèches du clavier** ou les touches **Z Q S D** pour déplacer l
 
 ## Lancer le jeu
 
-Le projet ne nécessite aucune installation ni dépendance. Ouvrez simplement [`index.html`](index.html) dans un navigateur web moderne.
-
-Vous pouvez également démarrer un serveur local depuis la racine du projet :
-
-```bash
-python3 -m http.server 8000
-```
-
-Puis ouvrez [http://localhost:8000](http://localhost:8000) dans votre navigateur.
+Le projet ne nécessite aucune installation ni dépendance. Ouvrez simplement [https://revolquentin.github.io/FormationAICYBMaker/https://revolquentin.github.io/FormationAICYBMaker/](https://revolquentin.github.io/FormationAICYBMaker/) dans un navigateur web moderne.
 
 ## Contenu de l’évaluation
 
